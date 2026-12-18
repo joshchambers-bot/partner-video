@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner video v9 review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e9f5ef);--mute:light-dark(#555a63,#a9bdb3);--line:light-dark(#e3e6ea,#1d3328);--mist:light-dark(#eafaf2,#0d2219);--green:#00a862;--band:light-dark(#00a862,#0b5c3a);--red:light-dark(#b3261e,#ff8a80);--amber:light-dark(#8a5a00,#ffcc66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(24px,3vw,32px);margin-bottom:18px}h3{font-size:19px}
+p{margin:0 0 12px}a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--mute);margin-bottom:14px}
+.lede{font-size:18px;max-width:68ch;margin-top:14px}
+.hero{background:var(--band);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem)}
+.hero .note{color:#e4fff1}
+.hero h1{color:#fff}
+.bars{margin-top:28px;display:grid;gap:18px}
+.bar h3{font-size:16px;margin-bottom:6px;color:#fff}
+.track{display:flex;height:44px;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.12);position:relative}
+.seg{display:flex;align-items:center;padding:0 6px;font-size:12px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-right:2px solid var(--band)}
+.s-p{background:rgba(255,255,255,.35);color:#0b0b10}.s-x{background:rgba(255,255,255,.7);color:#0b0b10}
+.s-f{background:repeating-linear-gradient(45deg,rgba(255,255,255,.55) 0 6px,rgba(255,255,255,.3) 6px 12px);color:#0b0b10}
+.s-w{background:#0b0b10;color:#fff}
+.limit{position:absolute;top:-4px;bottom:-4px;width:2px;background:#fff}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:#e4fff1;margin-top:4px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin-top:10px;color:#e4fff1}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:28px}
+.fig{border-top:2px solid rgba(255,255,255,.6);padding-top:10px}
+.fig b{font:500 30px/1.1 "Space Grotesk",sans-serif;display:block}
+.fig span{font-size:14px;color:#e4fff1}
+ol.fixes{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:f}
+ol.fixes li{counter-increment:f;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+ol.fixes li::before{content:counter(f);font:500 28px/1 "Space Grotesk",sans-serif;color:var(--green)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;margin-left:8px;vertical-align:2px;background:var(--mist);color:var(--ink)}
+.tag.must{background:var(--green);color:#fff}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td:first-child{font-weight:600;white-space:nowrap}
+.alt{background:var(--mist)}
+.cards{display:grid;gap:14px}
+.card{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--bg);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px}
+.card .meta{font-size:13px;color:var(--mute);margin-bottom:6px}
+.card .vo{font-size:17px;line-height:1.5;border-left:3px solid var(--green);padding-left:14px}
+.card.opt{border-style:dashed}
+.card h3{margin-bottom:6px}
+.ok{color:var(--green);font-weight:600}.warn{color:var(--amber);font-weight:600}.bad{color:var(--red);font-weight:600}
+.scroll{display:flex;gap:18px;overflow-x:auto;font-size:14px;padding-bottom:4px}
+.scroll a{flex:none;text-decoration:none;border-bottom:1px solid currentColor}
+.sources li{margin-bottom:6px}
+@media(max-width:720px){.card{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<section class="band hero">
+ <div class="wrap">
+  <p class="note">Internal review for Josh Chambers and Erick Kurniawan · My Octopart partner video, Animatic v9 (1:51) · 18 Dec 2026 · Draft, not for partners</p>
+  <h1>v9 explains the product well, but sells the partnership for 28 seconds and never says what to send</h1>
+  <p class="lede">Rebalance the film around the design win and an easy ask. The rewrite below runs 1:57 with Ask FAE and 1:48 without, and gives most of the runtime to why partners should join and how little it takes.</p>
+  <div class="bars" id="bars"></div>
+  <div class="key"><span style="--c:rgba(255,255,255,.35)">The problem</span><span style="--c:rgba(255,255,255,.7)">What it is</span><span style="--c:rgba(255,255,255,.45)">Ask FAE (coming soon)</span><span style="--c:#0b0b10">Why join and how to join</span></div>
+  <div class="figs">
+   <div class="fig"><b>37% → 59%</b><span>of runtime selling the partnership (benefits, ask, call to action)</span></div>
+   <div class="fig"><b>0s → 18s</b><span>on what to send and how easy it is</span></div>
+   <div class="fig"><b>19s → 9s</b><span>on Ask FAE, a feature not in the product today</span></div>
+   <div class="fig"><b>0 → 1</b><span>mentions of "design win", the reason partners care</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <nav class="scroll" aria-label="Sections"><a href="#fixes">Seven fixes</a><a href="#scenes">Scene by scene</a><a href="#script">Revised script</a><a href="#claims">Claims to clear</a><a href="#decisions">Decisions</a><a href="#sources">Sources</a></nav>
+ </div>
+</section>
+
+<section class="band" id="fixes">
+ <div class="wrap">
+  <h2>Seven fixes, in priority order</h2>
+  <ol class="fixes" id="fixlist"></ol>
+ </div>
+</section>
+
+<section class="band alt" id="scenes">
+ <div class="wrap">
+  <h2>Scene by scene: what works and what to change</h2>
+  <p class="note">The burned-in captions match Erick's script doc word for word, so the critique covers both.</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Scene</th><th>Time</th><th>Keep</th><th>Change</th></tr></thead><tbody id="scenerows"></tbody></table></div>
+  <h3 style="margin-top:26px">Across the whole film</h3>
+  <ul>
+   <li>No Octopart logo until a small line on the end card. Arrow will forward this, so brand it from the first frame.</li>
+   <li>UI text in the screen captures is too small to read in a shared window or on a phone. Push in on the part being discussed instead of showing the full browser.</li>
+   <li>Two long, near-static stretches (0:20–0:38 and 1:10–1:28) are where viewers drop off. Both get product footage in the rewrite.</li>
+   <li>Red placeholders remain at 0:46 (supplier names), 0:56–1:08 (Ask FAE concept label), and 1:42–1:50 (contact and QR). Fill or remove them before anything leaves the team.</li>
+   <li>Keep the burned-in captions (many people watch muted), and make them larger.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="script">
+ <div class="wrap">
+  <h2>Revised script: 1:57 with Ask FAE, 1:48 without</h2>
+  <p class="note">249 words. Timing assumes 145 words a minute plus one second per transition and a three-second end-card hold; v9 ran at 133 words a minute. The voiceover says "block diagram" because partners don't know our product name; keep "Sketch" as the on-screen UI label.</p>
+  <div class="cards" id="cards"></div>
+ </div>
+</section>
+
+<section class="band alt" id="claims">
+ <div class="wrap">
+  <h2>Claims to clear before Arrow sees it</h2>
+  <div class="tw"><table class="stack"><thead><tr><th>Claim</th><th>Status</th><th>Evidence</th><th>Owner</th></tr></thead><tbody id="claimrows"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="decisions">
+ <div class="wrap">
+  <h2>Four decisions before the next cut</h2>
+  <div class="tw"><table class="stack"><thead><tr><th>Decision</th><th>Recommendation</th><th>Who</th></tr></thead><tbody id="decrows"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band alt" id="sources">
+ <div class="wrap">
+  <h2>Sources</h2>
+  <ul class="sources">
+   <li><a href="https://altium.slack.com/archives/C0BJHJ4K1QA/p1796992965093959">#octopart-pmm thread: Dan's brief (11 Dec), v9 (16 Dec), and design-win feedback (17 Dec)</a></li>
+   <li><a href="https://docs.google.com/document/d/1zcK-yU0usLDvdSD6tfmEeKFBykVTptwZn21qhvpwum4/edit">My Octopart: Partner Video Script, Master (Draft), 16 Dec 2026</a></li>
+   <li><a href="https://altium.slack.com/files/U0BGUDA58SE/F0CCSK6PTNJ">Avnet x Discover Content Collaboration, 22 Jul 2026 (shared by Erick, 28 Oct)</a></li>
+   <li><a href="https://docs.google.com/document/d/1mfjQFPdHjnyGNo4CdJxZyHpgtSL0-p1DMMax9kfPLDg/edit">(WIP) Partner Guide for Reference Designs</a></li>
+   <li><a href="https://docs.google.com/document/d/1b1x7-457l3kNhZxSjh3mCPaHimYhM6MGq8XLMBrKgNM/edit">Demo Video (Partner Facing), earlier reference design script</a></li>
+   <li><a href="https://docs.google.com/presentation/d/1tvzEaS6NrmCwvKMpydGDIU8OId71IEdrS9bxEGyr5II/edit">Infineon meeting deck, 11 Jun 2026 (how sales pitches Discover)</a></li>
+   <li><a href="https://docs.google.com/presentation/d/1Jseum4b0c5oTiVbUz97ywMZjkbPDAu4f/edit">Manufacturer Engagement Process v4 (Tarek, Nov 2026)</a></li>
+   <li>#octopart-pmm messages: Chris Roe takeaways (28 Oct), electronica field notes (13 Nov), GDPR tick box test (16 Dec)</li>
+  </ul>
+ </div>
+</section>
+
+<script>
+{
+const v9=[["Problem",20,"p"],["What it is",18,"x"],["Montage",13,"x"],["Ask FAE",19,"f"],["Benefits",18,"w"],["Wait",10,"w"],["CTA",13,"w"]];
+const nw=[["Problem",19,"p"],["What it is",20,"x"],["Design win",16,"w"],["Benefits",21,"w"],["Ask FAE",9,"f"],["How to join",18,"w"],["CTA",14,"w"]];
+const mm=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+const bar=(t,a)=>{const tot=a.reduce((s,x)=>s+x[1],0);return `<div class="bar"><h3>${t} · ${mm(tot)}</h3><div class="track">${a.map(x=>`<div class="seg s-${x[2]}" style="width:${x[1]/120*100}%" title="${x[0]}, ${x[1]}s">${x[0]}</div>`).join("")}<div class="limit" style="left:calc(100% - 2px)" title="2:00 limit"></div></div><div class="scale"><span>0:00</span><span>1:00</span><span>2:00 limit</span></div></div>`};
+document.getElementById("bars").innerHTML=bar("v9 as cut",v9)+bar("Proposed",nw);
+
+const fixes=[
+["Add the design-win chain","must","v9 never says \"design win\", yet it is why a partner would bother. Show your three stages: design-in and shortlist, validation and qualification, production lock-in. Then say one design win can be worth millions in production orders. The earlier partner script promised to \"accelerate design wins\"; v9 lost that line."],
+["Say what to send and how little effort it takes","must","The video asks partners to \"get your first designs live\" but never says what that means. The Avnet terms already give the answer: a spreadsheet of links is enough to start, Altium rebuilds qualifying content at no charge, and partners review it before it is published. The Partner Guide adds: no minimum, start with one design."],
+["Explain My Octopart in one concrete sentence","must","At 0:38, a third of the way in, a partner still can't say what the product does. Replace \"industrial-grade intelligence\" and \"a journey that adapts to the engineer's context\" with what engineers actually do: build a block diagram, fill it with real parts, see lifecycle, alternates, and stock, and share it. Keep Dan's \"one-way search to a conversation\" as an on-screen caption."],
+["Cut Ask FAE to 9 seconds, or cut it","must","It takes 19 seconds (17% of the film) for a feature removed from the product. Keep a short version only if Tom commits to a date; a \"coming soon\" that Arrow forwards to its manufacturers is a promise Sales will have to keep."],
+["Fix four claims before Arrow sees it","must","\"Reports on which engineers explored your designs\" promises named-user data that depends on the marketing opt-in tick box and Legal. \"From multiple suppliers\" isn't true of the library yet. \"Get seen first\" sounds like paid ranking and undercuts our neutrality pitch. \"Live stock and pricing\" leads with price; your positioning leads with lifecycle, alternates, and stock. Details in the claims table."],
+["Speak to distributors as well as manufacturers","should","Arrow is sharing this with the manufacturers it represents, so both will watch. v9 only talks to manufacturers (\"your FAE\", \"your part\"). One line covers distributors: earlier demand for the lines they carry."],
+["Finish the end card and track it","should","No URL, placeholder contact and QR, and Arrow's manufacturers don't have an \"Octopart partner team\". Add a tracked URL and QR per channel (Arrow, direct, events), an Arrow version of the card, and a three-second hold. Route leads to Sales as stage 1 of Tarek's onboarding process, using the planned Get Discovered page."]
+];
+document.getElementById("fixlist").innerHTML=fixes.map(f=>`<li><div><h3>${f[0]}<span class="tag ${f[1]}">${f[1]=="must"?"Must fix":"Should fix"}</span></h3><p style="margin-top:6px">${f[2]}</p></div></li>`).join("");
+
+const scenes=[
+["1 Hook","0:00–0:20","Dan's strongest message (\"buying signals come too late\"). The journey line is clear and the \"Supplier Z wins\" tag lands.","Trim to 19 seconds. Add the Octopart logo from frame 1."],
+["2 The opportunity","0:20–0:38","The title card names the product.","18 seconds of abstract language over a near-static frame. Switches between \"My Octopart\" and \"Octopart\". Fold into the montage and say what it does."],
+["3 Montage","0:38–0:51","The best product moment. The signed-in avatar on every screen meets Arrow's condition.","Show an engineer starting from a partner's block diagram, with that partner's parts already in the blocks: that is the mechanism partners pay attention to. Lead with lifecycle, alternates, and stock, then price. Drop \"from multiple suppliers\" for now."],
+["4 Ask FAE","0:51–1:10","A real engineering question (EMC on a two-layer board).","Too long for a feature that isn't in the product. 9 seconds with a date, or cut."],
+["5 What partners get","1:10–1:28","The right idea: an earlier signal.","Only 18 seconds for the heart of the brief, and the three cards repeat one idea. No design win, revenue, reach, or distributor angle. \"Which engineers\" needs consent first."],
+["6 Cost of waiting","1:28–1:38","The strongest image in the film: your part versus Supplier Z. Use it as the thumbnail.","Replace \"get seen first\". Tie the loss to the design win: your competitor's part gets locked in."],
+["7 Call to action","1:38–1:51","A clear verb.","No URL; contact and QR are placeholders. Never says what to send or how easy it is. The card fades too soon to read."]
+];
+document.getElementById("scenerows").innerHTML=scenes.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
+
+const script=[
+["1 The problem","0:00–0:19",43,"Keep v9's journey line and the \"Supplier Z wins\" tag. Octopart logo from the first frame. Push in on the three late signals.","Engineers are choosing parts for their next design right now. The first signal you see is an offer click, a CAD download, or an order. By then, the choice is made. When a competitor wins, you never knew you were in the running.",0],
+["2 What My Octopart is","0:19–0:39",44,"Signed in. An engineer opens a partner's block diagram (\"Motor controller, Supplier B\") and saves it to My Octopart. The blocks are already filled with Supplier B parts. The part panel shows lifecycle, alternates, and stock, then price. Share to a teammate. Caption: \"From one-way search to a conversation.\"","My Octopart moves that signal to the start. Signed-in engineers build a block diagram, fill each block with real parts, with lifecycle, alternates, and stock in view, and share it with their team. They can start from a proven design. It could be yours.",0],
+["3 The design win","0:39–0:55",36,"The chosen part travels along three steps: design-in and shortlist, validation and qualification (eval board, FAE), production lock-in. It lands on a frozen BOM and a volume counter climbs. Caption: \"Design win\".","That first pick matters. The part in the block diagram makes the shortlist, gets validated, and is locked into the production BOM. That is a design win, and one can be worth millions in production orders.",0],
+["4 What partners get","0:55–1:16",47,"Four cards, each with a picture of the proof: In the design from the first block · Engagement long before an order (views, saves, shares, clicks on your parts) · Reach beyond your sales coverage · Distributors: earlier demand for your line card. Small line: \"Engagement reporting follows user consent.\"","Join, and your designs are there at that first pick. You see how signed-in engineers engage, from the first view to the clicks on your parts, long before an order. You reach projects beyond your sales coverage. And distributors see demand earlier for the lines they carry.",0],
+["5 Ask FAE (only if Tom commits to a date)","1:16–1:25",17,"Ask FAE button with a dated tag. The EMC question and answer appear as on-screen text only.","Coming soon, Ask FAE lets engineers ask your experts directly, so your part stays in the design.",1],
+["6 Joining is easy","1:25–1:43",40,"Three steps: Send what you have (start with one design) · We rebuild it at no charge · You approve, it goes live. Then v9's split screen: your part versus Supplier Z, with Supplier Z's part dropping into a locked BOM.","Joining is simple. Send what you have: block diagrams, reference designs, even a list of links. We rebuild them at no charge, and you approve before anything goes live. Sit it out, and your competitor's part gets locked in instead.",0],
+["7 Call to action","1:43–1:57",22,"\"Be in the design from the first block.\" Button: Talk to your Octopart partner team. Tracked URL and QR per channel. The Arrow version adds Arrow's contact. Hold three seconds.","Don't wait for the purchase order to find out. Talk to your Octopart partner team today, and get your first designs live.",0]
+];
+document.getElementById("cards").innerHTML=script.map(s=>`<div class="card${s[5]?" opt":""}"><div><h3>${s[0]}</h3><div class="meta">${s[1]} · ${s[2]} words</div><p style="font-size:15px">${s[3]}</p></div><div class="vo">${s[4]}</div></div>`).join("");
+
+const claims=[
+["\"Reports on which engineers explored your designs\" (v9)","<span class=\"bad\">Rewrite</span>","Named-user data shared with partners needs the marketing opt-in. The tick box was tested in Marketo on 15 Dec with one issue left and has no go-live date. Chris Roe's list of what we can give partners: opens in Altium Designer, downloads, and clicks on the parts; cart and RFQ don't exist yet. The rewrite says \"how signed-in engineers engage\" with a consent line.","Product, Legal"],
+["\"Proven reference designs from multiple suppliers\" (v9)","<span class=\"bad\">Removed</span>","198 of 199 Solutions were Renesas on 17 Nov. Würth was said to have 70 to 80 designs live, but Erick couldn't find them. Keep the generic Supplier A to F gallery, which meets Dan's ask, without the spoken claim.","Chris Roe"],
+["\"Get seen first\" (v9)","<span class=\"bad\">Removed</span>","Reads as paid ranking. The partner deck leads with openness and neutrality.","Josh"],
+["\"Lifecycle, alternates, and stock in view\"","<span class=\"warn\">Confirm</span>","Your positioning order. v9's screens show stock and price only; Product to confirm lifecycle and alternates appear in the block-diagram part picker.","Product"],
+["\"We rebuild them at no charge\"","<span class=\"warn\">Confirm</span>","The Avnet terms say Altium recreates qualifying content at no charge. Confirm the offer applies to every partner, not only Avnet.","Chris Roe"],
+["\"You approve before anything goes live\" and \"even a list of links\"","<span class=\"ok\">Supported</span>","Avnet terms: partners review recreated content before publication, and a spreadsheet of source URLs is enough to begin. Chris Roe: partner consent is needed for Solutions.","None"],
+["\"One design win can be worth millions\"","<span class=\"warn\">Sense-check</span>","Your words in the thread (\"potentially millions\"), hedged with \"can\". Worth a quick look from Dan, who will use it with Arrow.","Dan"],
+["\"Reach projects beyond your sales coverage\"","<span class=\"ok\">Supported</span>","Matches how Sales pitches Discover (\"influence projects beyond direct sales coverage\").","None"],
+["Ask FAE \"coming soon\"","<span class=\"warn\">Decide</span>","Removed from the demo and from My Octopart. You were taking it to Tom on 17 Dec.","Tom"]
+];
+document.getElementById("claimrows").innerHTML=claims.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
+
+const dec=[
+["Ask FAE in or out","Keep 9 seconds only with a committed date in writing; otherwise cut it, and the film runs 1:48.","Josh with Tom, then tell Dan"],
+["One name","Say \"My Octopart\" in the voiceover. If Dan wants Discover named, add \"part of Octopart Discover\" on the title card only.","Josh with Dan"],
+["Engagement data partners get at launch","Agree the metrics and the level (company, role, or named user) before the video promises them. The opt-in tick box is what makes \"who engages\" possible.","Product, Legal"],
+["Where leads go","One tracked URL and QR per channel, landing on the Get Discovered page, owned by Sales as stage 1 of the onboarding process.","Josh with Sales and Tarek"]
+];
+document.getElementById("decrows").innerHTML=dec.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
+}
+</script>
+</body>
+</html>
